@@ -1,0 +1,1 @@
+![](https://github.com/Alejandrotr22/TCNoviembre_Toste_Yared/blob/feature_2/img/entidad-relacion.png)
