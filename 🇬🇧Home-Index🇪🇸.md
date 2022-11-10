@@ -1,4 +1,4 @@
-Welcome to the PorrasTostePérez wiki!
+Welcome to the ApuestasTostePérez wiki!
 
 You can choose the Wiki's language
 
